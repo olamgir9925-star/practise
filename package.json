@@ -1,0 +1,22 @@
+{
+  "name": "practise",
+  "version": "1.0.0",
+  "description": "Learning GIT and Python Foundation",
+  "main": "train.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    "train": "node index.js"
+     
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olamgir9925-star/practise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/olamgir9925-star/practise/issues"
+  },
+  "homepage": "https://github.com/olamgir9925-star/practise#readme"
+}
